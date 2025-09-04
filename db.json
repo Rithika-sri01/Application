@@ -1,0 +1,94 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "RITHI",
+      "age": 18,
+      "city": "sathy"
+    },
+    {
+      "id": "2",
+      "name": "SUBA",
+      "age": 19,
+      "city": "sathy"
+    },
+    {
+      "id": "3",
+      "name": "VIDHU",
+      "age": 19,
+      "city": "nagar"
+    },
+    {
+      "id": "4",
+      "name": "PRATHU",
+      "age": 21,
+      "city": "vadavalli"
+    },
+    {
+      "id": "5",
+      "name": "MANO",
+      "age": 18,
+      "city": "sathy"
+    },
+    {
+      "id": "6",
+      "name": "VAISHU",
+      "age": 20,
+      "city": "sathy"
+    },
+    {
+      "id": "7",
+      "name": "RITHIKA",
+      "age": 18,
+      "city": "sathy"
+    },
+    {
+      "id": "8",
+      "name": "SRI",
+      "age": 16,
+      "city": "india"
+    },
+    {
+      "id": "9",
+      "name": "POOVI",
+      "age": 17,
+      "city": "sathy"
+    },
+    {
+      "id": "10",
+      "name": "PRINCIA",
+      "age": 11,
+      "city": "erode"
+    },
+    {
+      "id": "11",
+      "name": "VISHU",
+      "age": 11,
+      "city": "erode"
+    },
+    {
+      "id": "12",
+      "name": "PRIYA",
+      "age": 11,
+      "city": "erode"
+    },
+    {
+      "id": "13",
+      "name": "DHARSHANA",
+      "age": 11,
+      "city": "erode"
+    },
+    {
+      "id": "14",
+      "name": "DHARSHANA",
+      "age": 11,
+      "city": "erode"
+    },
+    {
+      "id": "15",
+      "name": "PREMA",
+      "age": 11,
+      "city": "erode"
+    }
+  ]
+}
